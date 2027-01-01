@@ -1,0 +1,3 @@
+variant,invitation_rate_percent,relative_multiplier_invites,relative_multiplier_any_reply,sample_size
+template_cover_letter,3.1,1.0,1.0,10578
+ai_personalized_cover_letter,7.3,2.3,1.6,10578

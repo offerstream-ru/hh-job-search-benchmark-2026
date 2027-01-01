@@ -1,0 +1,5 @@
+stage,share_percent,sample_size,notes
+no_response_silence,65,22705,"Отклики без ответа (тишина), база OfferStream 2025-2026"
+rejection_discard,30,22705,"Отказ работодателя (chat_state=discard)"
+invitation_total,5,22705,"Все приглашения, включая автотесты и анкеты"
+live_invitation_upper_bound,4.7,11737,"Живое приглашение с перепиской человека (~1 на 21 отклик; консервативный ориентир 1 на 20-50)"

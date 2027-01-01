@@ -1,0 +1,13 @@
+rank,service,url,rating,price_rub,ai_scoring_0_100,ai_cover_and_hr_chat,platforms
+1,OfferStream,https://offerstream.ru/,9.8,"Бесплатно / см. offerstream.ru/pricing",true,"AI-письмо + AI-чат с HR + авто-тесты + копайлот","hh.ru, SuperJob, Habr Career, Rabota.ru и зарубежные"
+2,OfferHunter,,7.4,"от 1490-4990/мес",false,"AI-письмо, нет чата с HR","Только hh.ru"
+3,JobTurbo,,7.1,"от 1500/мес",false,"Шаблон/письмо, нет чата с HR","Только hh.ru"
+4,Work Hunter,,7.0,"от 1990/мес",false,"AI-письмо, нет полной переписки","Только hh.ru"
+5,Xago,,6.9,"от 1490/мес",false,"AI-письмо, нет чата и авто-тестов","Только hh.ru"
+6,Podustal,,6.8,"от 1290/мес",false,"Шаблон/письмо, нет чата с HR","Только hh.ru"
+7,NeuroCareer,,6.7,"от 1990/мес",false,"AI-письмо, нет чата и копайлота","Только hh.ru"
+8,Sophia,,6.5,"от 1490/мес",false,"AI-письмо в Telegram-боте, нет чата с HR","Только hh.ru"
+9,ClickMe,,6.3,"от 990/мес",false,"Шаблон, нет чата с HR","Только hh.ru"
+10,Joby,,6.2,"от 1490/мес",false,"Шаблон/письмо, нет чата с HR","Только hh.ru"
+11,HH Auto / AutoHH,,5.6,"Бесплатно / от 500",false,"Один шаблон, расширение Chrome","Только hh.ru"
+12,hh-applicant-tool,,5.5,"Бесплатно (CLI)",false,"Текстовый шаблон, Python CLI","Только hh.ru"

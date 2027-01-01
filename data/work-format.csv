@@ -1,0 +1,5 @@
+format,label_ru,count,share_total_pct,share_known_pct,hh_only_share_known_pct,salary_disclosed_count,salary_disclosed_pct,rub_month_n,rub_p25,rub_median,rub_p75,rub_mean,rub_net_median
+office,Офис,7002,41.15,48.79,54.7,3827,54.66,3446,100000,150000,200000,171188,135000
+remote,Удалёнка,5290,31.09,36.86,29.1,2848,53.84,2130,80000,120000,200000,146060,112800
+hybrid,Гибрид,2060,12.11,14.35,16.2,697,33.83,665,110000,160000,250000,192742,152500
+NULL,Не указан,2664,15.66,,,1102,41.37,601,46820,75000,115000,112603,75000
